@@ -17,15 +17,9 @@
 
 ## 🌍 Скриншоты
 
-### Мир VEXORY
-
 ![VEXORY World](assets/screenshots/vexory-world.webp)
 
-### Измерения
-
 ![VEXORY Dimensions](assets/screenshots/vexory-dimensions.webp)
-
-### Приключения
 
 ![VEXORY Adventure](assets/screenshots/vexory-adventure.webp)
 
