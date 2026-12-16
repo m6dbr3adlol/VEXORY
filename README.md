@@ -1,7 +1,5 @@
 # VEXORY
-Official VEXORY Minecraft Modpack &amp; Server Project
-# VEXORY
-### Твой мир. Твои приключения. Твои возможности.
+### Мир без границ
 
 Масштабная модифицированная сборка Minecraft 1.21.1, объединяющая RPG, технологии Create, магию, исследование и приключения.
 
