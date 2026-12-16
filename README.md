@@ -1,8 +1,7 @@
 
 <div align="center">
 
-<img src="assets/logo.webp" width="260" alt="VEXORY Logo">
-
+<img src="assets/screenshots/logo.webp" width="260" alt="VEXORY Logo">
 # VEXORY
 
 ### Твой мир. Твои приключения. Твои возможности.
