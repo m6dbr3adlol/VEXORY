@@ -21,7 +21,7 @@
 
 ![VEXORY Dimensions](assets/screenshots/vexory-dimensions.webp)
 
-![VEXORY Adventure](assets/screenshots/vexory-adventure.png)
+![VEXORY Adventure](https://raw.githubusercontent.com/m6dbr3adlol/VEXORY/main/assets/screenshots/vexory-adventure.png)
 
 ## 💻 Техническая информация
 
